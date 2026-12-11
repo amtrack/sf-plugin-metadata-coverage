@@ -37,7 +37,7 @@ This is a Salesforce CLI plugin built with OCLIF that checks metadata coverage r
 - **Channel Validation**: Supports validation against multiple Salesforce channels:
   - Classic Packaging (1GP managed/unmanaged)
   - Second Generation Packaging (2GP managed/unlocked)
-  - API channels (Metadata API, Tooling API, Apex Metadata API)
+  - API channels (Metadata API, Apex Metadata API)
   - Other deployment methods and tooling (changesets, source tracking)
 
 ### Data Flow
