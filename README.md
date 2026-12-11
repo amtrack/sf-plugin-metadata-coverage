@@ -16,7 +16,7 @@ sf plugins install sf-plugin-metadata-coverage
 
 ```sh-session
 $ sf metadata-coverage check --source-dir force-app --2gp-unlocked
-Downloading Metadata Coverage Report v64... done
+Downloading Metadata Coverage Report v68... done
 Found 38 metadata type to check.
 All metadata types are supported.
 ```
@@ -25,7 +25,7 @@ The command prints metadata types that are not supported and exits with an error
 
 ```sh-session
 $ sf metadata-coverage check --source-dir force-app --2gp-managed
-Using cached Metadata Coverage Report v64.
+Using cached Metadata Coverage Report v68.
 Found 38 metadata type to check.
 === Unsupported Metadata Types
 
@@ -49,7 +49,7 @@ sf metadata-coverage check -m CustomHelpMenuSection --2gp-managed
 ... or maybe in the upcoming release?
 
 ```shell
-sf metadata-coverage check -m CustomHelpMenuSection --2gp-managed --api-version 65.0
+sf metadata-coverage check -m CustomHelpMenuSection --2gp-managed --api-version 68.0
 ```
 
 Can I create an Unlocked Package from my source directory?
@@ -78,7 +78,7 @@ Check the Metadata Coverage for the given source directory, metadata type or pac
 USAGE
   $ sf metadata-coverage check [--json] [--flags-dir <value>] [--api-version <value>] [-d <value>...] [-x <value>] [-m
     <value>...] [--1gp-managed] [--1gp-unmanaged] [--2gp-managed] [--2gp-unlocked] [--2gp-unlocked-with-namespace]
-    [--source-tracking] [--tooling-api] [--metadata-api] [--apex-metadata-api] [--changesets]
+    [--source-tracking] [--metadata-api] [--apex-metadata-api] [--changesets]
 
 FLAGS
   --api-version=<value>  The API version of the Metadata Coverage Report to use.
@@ -98,7 +98,6 @@ METADATA COVERAGE CHANNELS FLAGS
   --changesets
   --metadata-api
   --source-tracking
-  --tooling-api
 
 GLOBAL FLAGS
   --flags-dir=<value>  Import flag values from a directory.
@@ -113,7 +112,7 @@ EXAMPLES
 
   $ sf metadata-coverage check --metadata CustomHelpMenuSection --2gp-unlocked --2gp-managed
 
-  $ sf metadata-coverage check --metadata CustomHelpMenuSection --2gp-managed --api-version 65.0
+  $ sf metadata-coverage check --metadata CustomHelpMenuSection --2gp-managed --api-version 68.0
 ```
 
 _See code: [lib/commands/metadata-coverage/check.js](https://github.com/amtrack/sf-plugin-metadata-coverage/blob/main/src/commands/metadata-coverage/check.ts)_

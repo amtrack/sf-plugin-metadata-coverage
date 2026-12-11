@@ -22,7 +22,7 @@ export class MetadataCoverageCheck extends SfCommand<MetadataCoverageResult> {
     "<%= config.bin %> <%= command.id %> --manifest src/package.xml --1gp-managed",
     "<%= config.bin %> <%= command.id %> --metadata CustomHelpMenuSection --2gp-unlocked",
     "<%= config.bin %> <%= command.id %> --metadata CustomHelpMenuSection --2gp-unlocked --2gp-managed",
-    "<%= config.bin %> <%= command.id %> --metadata CustomHelpMenuSection --2gp-managed --api-version 65.0",
+    "<%= config.bin %> <%= command.id %> --metadata CustomHelpMenuSection --2gp-managed --api-version 68.0",
   ];
 
   public static readonly requiresProject = true;
@@ -67,7 +67,6 @@ export class MetadataCoverageCheck extends SfCommand<MetadataCoverageResult> {
     "source-tracking": Flags.boolean({
       helpGroup: "Metadata Coverage Channels",
     }),
-    "tooling-api": Flags.boolean({ helpGroup: "Metadata Coverage Channels" }),
     "metadata-api": Flags.boolean({ helpGroup: "Metadata Coverage Channels" }),
     "apex-metadata-api": Flags.boolean({
       helpGroup: "Metadata Coverage Channels",
@@ -208,7 +207,6 @@ const FLAG_TO_CHANNEL: {
   "2gp-unlocked": "unlockedPackagingWithoutNamespace",
   "2gp-unlocked-with-namespace": "unlockedPackagingWithNamespace",
   "source-tracking": "sourceTracking",
-  "tooling-api": "toolingApi",
   "metadata-api": "metadataApi",
   "apex-metadata-api": "apexMetadataApi",
   changesets: "changeSets",
